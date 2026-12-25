@@ -1,0 +1,407 @@
+{
+ "app": "praktika",
+ "version": 1,
+ "savedAt": "2026-12-25T07:14:06.496Z",
+ "practices": [
+  {
+   "id": "mxn5ti2swm9mo",
+   "title": "ПП.01",
+   "place": "1-ый МОК",
+   "supervisor": "Хрущенко Артем Сергеевич",
+   "start": "2026-12-01",
+   "end": "2026-12-28",
+   "week": 5,
+   "holidays": true,
+   "off": [],
+   "planned": 0,
+   "students": [
+    {
+     "id": "mxn5t8shymtrh",
+     "name": "Кулешов Матвей",
+     "group": "24ИС",
+     "login": "mat_kulesh",
+     "password": "0401"
+    },
+    {
+     "id": "mxpuxt56n1ih2",
+     "name": "Коршак Егор",
+     "group": "24ИС",
+     "login": "egor_korshak",
+     "password": "1111"
+    },
+    {
+     "id": "mxpuyiwi9vvzf",
+     "name": "Косикова Аня",
+     "group": "24ИС",
+     "login": "kosikova_anya",
+     "password": "2222"
+    },
+    {
+     "id": "mxpuyquyeilft",
+     "name": "Строков Александр",
+     "group": "24ИС",
+     "login": "strokov_sanya",
+     "password": "3333"
+    },
+    {
+     "id": "mxpuz02ba0pac",
+     "name": "Гросу Петр",
+     "group": "24ИС",
+     "login": "grosu_pert",
+     "password": "4444"
+    },
+    {
+     "id": "mxpuz5ezoqglm",
+     "name": "Малышев Сергей",
+     "group": "24ИС",
+     "login": "mal_sergey",
+     "password": "5555"
+    },
+    {
+     "id": "mxpuzm3q3dmq8",
+     "name": "Гусев Даниил",
+     "group": "24ИС",
+     "login": "gusev_danil",
+     "password": "6666"
+    },
+    {
+     "id": "mxpuzupft1nzz",
+     "name": "Арушанян Арман",
+     "group": "24ИС",
+     "login": "arush_arman",
+     "password": "7777"
+    },
+    {
+     "id": "mxpv000okgrmj",
+     "name": "Гусев Александр",
+     "group": "24ИС",
+     "login": "gusev_sanya",
+     "password": "8888"
+    }
+   ]
+  }
+ ],
+ "attendance": [
+  {
+   "key": "mxn5ti2swm9mo_2026-12-01",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-01",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "P",
+    "mxpuz5ezoqglm": "P",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "P",
+    "mxpv000okgrmj": "E",
+    "mxpuzupft1nzz": "A"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-02",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-02",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "P",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "E"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-03",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-03",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "A",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "E"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-04",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-04",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "A",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "E"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-07",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-07",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "A",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "P",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "A",
+    "mxpuzupft1nzz": "P",
+    "mxpv000okgrmj": "E"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-08",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-08",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "A",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "A",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "E"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-09",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-09",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "A",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "P",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "P",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "E"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-10",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-10",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "A",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "E"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-11",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-11",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "A",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "A",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "E"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-14",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-14",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "P",
+    "mxpuz5ezoqglm": "P",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "P",
+    "mxpuzupft1nzz": "P",
+    "mxpv000okgrmj": "P"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-15",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-15",
+   "marks": {
+    "mxn5t8shymtrh": "A",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "P",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "P"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-16",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-16",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "P",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "P",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "P"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-17",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-17",
+   "marks": {
+    "mxn5t8shymtrh": "A",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "A",
+    "mxpuyquyeilft": "A",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "A",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "A"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-18",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-18",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "A",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "P",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "P"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-21",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-21",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "A",
+    "mxpuz02ba0pac": "P",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "P",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "P"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-22",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-22",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "A",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "A",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "A"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-23",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-23",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "A",
+    "mxpuyquyeilft": "A",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzdxmx7ko4": "A",
+    "mxpuzm3q3dmq8": "P",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "P"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-24",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-24",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "P",
+    "mxpuzm3q3dmq8": "A",
+    "mxpuzupft1nzz": "P",
+    "mxpv000okgrmj": "P"
+   }
+  },
+  {
+   "key": "mxn5ti2swm9mo_2026-12-25",
+   "practiceId": "mxn5ti2swm9mo",
+   "date": "2026-12-25",
+   "marks": {
+    "mxn5t8shymtrh": "P",
+    "mxpuxt56n1ih2": "P",
+    "mxpuyiwi9vvzf": "P",
+    "mxpuyquyeilft": "P",
+    "mxpuz02ba0pac": "A",
+    "mxpuz5ezoqglm": "A",
+    "mxpuzm3q3dmq8": "A",
+    "mxpuzupft1nzz": "A",
+    "mxpv000okgrmj": "P"
+   }
+  }
+ ]
+}
